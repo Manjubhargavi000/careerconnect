@@ -1,0 +1,120 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ── Light Theme (default) ────────────────────────────────── */
+:root,
+[data-theme="light"] {
+  --page-bg:      #f4f6fb;
+  --page-bg-dark: #0d1117;
+  --card-bg:      #ffffff;
+  --nav-bg:       #ffffff;
+  --input-bg:     #ffffff;
+  --zone-bg:      #f9fafb;
+  --border:       #e2e8f0;
+  --text-heading: #1e293b;
+  --text-muted:   #64748b;
+  --hover-bg:     #f1f5f9;
+  --accent:       #2563eb;
+  --accent-light: #eff6ff;
+  color-scheme: light;
+}
+
+/* ── Dark Theme ───────────────────────────────────────────── */
+[data-theme="dark"] {
+  --page-bg:      #0d1117;
+  --page-bg-dark: #010409;
+  --card-bg:      #161b22;
+  --nav-bg:       #161b22;
+  --input-bg:     #21262d;
+  --zone-bg:      #21262d;
+  --border:       #30363d;
+  --text-heading: #e6edf3;
+  --text-muted:   #8b949e;
+  --hover-bg:     #21262d;
+  color-scheme: dark;
+}
+
+/* ── Accent Colors ────────────────────────────────────────── */
+[data-accent="blue"]   { --accent: #2563eb; --accent-light: #eff6ff; }
+[data-accent="green"]  { --accent: #10b981; --accent-light: #ecfdf5; }
+[data-accent="violet"] { --accent: #7c3aed; --accent-light: #f5f3ff; }
+[data-accent="orange"] { --accent: #f97316; --accent-light: #fff7ed; }
+
+/* ── Base ─────────────────────────────────────────────────── */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--page-bg, #f4f6fb);
+  color: var(--text-heading, #1e293b);
+  transition: background-color 0.25s, color 0.25s;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Apply accent to search & filter buttons globally */
+.search-btn,
+.upload-local-btn,
+.proceed-btn,
+.signin-submit-btn,
+.browse-btn,
+.new-col-submit {
+  background: var(--accent, #2563eb) !important;
+}
+.search-btn:hover,
+.upload-local-btn:hover,
+.proceed-btn:hover,
+.browse-btn:hover {
+  filter: brightness(0.9);
+}
+
+.company-name,
+.results-count strong,
+.saved-company,
+.reset-btn,
+.signup-link,
+.forgot-link,
+.navbar__link--active {
+  color: var(--accent, #2563eb) !important;
+}
+
+.tag-badge:hover,
+.tag-badge:focus-visible,
+.cloud-btn:hover {
+  background-color: var(--accent, #2563eb) !important;
+  color: #fff !important;
+}
+
+.tag-badge {
+  background-color: var(--accent-light, #eff6ff) !important;
+  color: var(--accent, #2563eb) !important;
+}
+.tag-badge:hover,
+.tag-badge:focus-visible {
+  background-color: var(--accent, #2563eb) !important;
+  color: #fff !important;
+}
+
+.navbar__link--active {
+  background: var(--accent-light, #eff6ff) !important;
+}
+
+.contract-pill {
+  background: var(--accent-light, #eff6ff) !important;
+  color: var(--accent, #2563eb) !important;
+  border-color: color-mix(in srgb, var(--accent, #2563eb) 30%, transparent) !important;
+}

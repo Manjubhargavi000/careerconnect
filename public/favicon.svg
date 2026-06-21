@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#2563eb"/>
+
+  <!-- Briefcase body -->
+  <rect x="13" y="26" width="38" height="26" rx="4" ry="4" fill="#ffffff"/>
+
+  <!-- Briefcase handle -->
+  <path d="M24 26v-5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v5"
+        fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Center clasp / connection bar -->
+  <rect x="13" y="36" width="38" height="4" rx="2" fill="#bfdbfe"/>
+
+  <!-- Connection nodes on clasp -->
+  <circle cx="32" cy="38" r="3.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+</svg>
